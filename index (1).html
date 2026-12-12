@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hash Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>HASH GENERATOR</h1>
+        <p class="subtitle">Generate Secure Hash Values</p>
+
+        <div class="input-section">
+
+            <label>Enter Your Text</label>
+
+            <textarea id="inputText"
+            placeholder="Enter your text here..."></textarea>
+
+            <label>Select Hash Algorithm</label>
+
+            <select id="algorithm">
+                <option value="md5">MD5</option>
+                <option value="sha1">SHA-1</option>
+                <option value="sha256" selected>SHA-256</option>
+                <option value="sha512">SHA-512</option>
+            </select>
+
+            <button onclick="generateHash()">
+                Generate Hash
+            </button>
+
+        </div>
+
+        <div class="result-section">
+
+            <h3>Generated Hash</h3>
+
+            <textarea id="hashResult"
+            placeholder="Generated hash appears here..."
+            readonly></textarea>
+
+            <button class="copy-btn" onclick="copyHash()">
+                Copy Hash
+            </button>
+
+        </div>
+
+        <p id="message"></p>
+
+        <footer>
+            Hash Generator | Kali Linux Project
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
